@@ -1,1 +1,1 @@
-Welcome to the softwareDesigner wiki!
+![软件设计师考试重点](https://raw.githubusercontent.com/junhey/softwareDesigner/master/images/%E8%BD%AF%E4%BB%B6%E8%AE%BE%E8%AE%A1%E5%B8%88%E8%80%83%E8%AF%95%E9%87%8D%E7%82%B9.png)
